@@ -53,7 +53,8 @@ You can ship it.
 ## Install
 
 ```bash
-pip install tiny-memory
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-memory.git
 ```
 
 Or just copy `tiny_memory.py` into your project — it's one file, zero deps.
