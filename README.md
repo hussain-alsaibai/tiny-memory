@@ -54,7 +54,7 @@ You can ship it.
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-memory.git
+pip install git+https://github.com/hussain-alsaibai/tiny-memory.git
 ```
 
 Or just copy `tiny_memory.py` into your project — it's one file, zero deps.
